@@ -16,6 +16,8 @@ jobs:
   build:
     name: Validate Static Website
     runs-on: ubuntu-latest
+    environment: production
+
 
     steps:
       # Step 1: Get repository code
